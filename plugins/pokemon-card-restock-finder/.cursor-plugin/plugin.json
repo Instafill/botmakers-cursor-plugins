@@ -1,0 +1,13 @@
+{
+  "name": "pokemon-card-restock-finder",
+  "version": "1.0.0",
+  "description": "Sealed Pokémon TCG products at card shops and retailers: stock and price comparison. Each result says when it was last checked. Unofficial, not affiliated with Pokémon.",
+  "author": {
+    "name": "Botmakers LLC",
+    "email": "support@buildershq.net"
+  },
+  "homepage": "https://car-deals-mcp.vercel.app",
+  "repository": "https://github.com/Instafill/botmakers-cursor-plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png"
+}

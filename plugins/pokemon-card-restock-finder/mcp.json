@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "pokemon-card-restock-finder": {
+      "url": "https://tcg-stock-mcp.vercel.app/mcp"
+    }
+  }
+}

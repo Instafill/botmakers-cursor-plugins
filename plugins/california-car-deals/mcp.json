@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "california-car-deals": {
+      "url": "https://car-deals-mcp.vercel.app/mcp"
+    }
+  }
+}

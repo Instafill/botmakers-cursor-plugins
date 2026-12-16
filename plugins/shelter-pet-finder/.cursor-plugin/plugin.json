@@ -1,0 +1,13 @@
+{
+  "name": "shelter-pet-finder",
+  "version": "1.0.0",
+  "description": "Adoptable dogs, cats and other pets listed by US shelters, searched by place.",
+  "author": {
+    "name": "Botmakers LLC",
+    "email": "support@buildershq.net"
+  },
+  "homepage": "https://car-deals-mcp.vercel.app",
+  "repository": "https://github.com/Instafill/botmakers-cursor-plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png"
+}

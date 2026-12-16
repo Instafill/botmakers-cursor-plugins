@@ -1,0 +1,24 @@
+{
+  "name": "botmakers",
+  "owner": {
+    "name": "Botmakers LLC",
+    "email": "support@buildershq.net"
+  },
+  "plugins": [
+    {
+      "name": "california-car-deals",
+      "source": "plugins/california-car-deals",
+      "description": "New and used cars listed by a growing set of California dealerships, with price comparisons and price drops by VIN. Each result says when it was last checked."
+    },
+    {
+      "name": "pokemon-card-restock-finder",
+      "source": "plugins/pokemon-card-restock-finder",
+      "description": "Sealed Pokémon TCG products at card shops and retailers: stock and price comparison. Each result says when it was last checked. Unofficial, not affiliated with Pokémon."
+    },
+    {
+      "name": "shelter-pet-finder",
+      "source": "plugins/shelter-pet-finder",
+      "description": "Adoptable dogs, cats and other pets listed by US shelters, searched by place."
+    }
+  ]
+}

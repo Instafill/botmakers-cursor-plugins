@@ -1,0 +1,13 @@
+{
+  "name": "california-car-deals",
+  "version": "1.0.0",
+  "description": "New and used cars listed by a growing set of California dealerships, with price comparisons and price drops by VIN. Each result says when it was last checked.",
+  "author": {
+    "name": "Botmakers LLC",
+    "email": "support@buildershq.net"
+  },
+  "homepage": "https://car-deals-mcp.vercel.app",
+  "repository": "https://github.com/Instafill/botmakers-cursor-plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png"
+}

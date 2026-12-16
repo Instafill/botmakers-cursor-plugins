@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "shelter-pet-finder": {
+      "url": "https://pet-adoption-mcp.vercel.app/mcp"
+    }
+  }
+}
